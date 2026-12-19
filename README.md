@@ -4,6 +4,7 @@
 
 <img width="1440" height="900" alt="Image" src="https://github.com/user-attachments/assets/05354b29-dd6e-4718-9f02-19638ce846ca" />
 
+<img width="909" height="560" alt="schematic" src="https://github.com/user-attachments/assets/b82b00b3-f917-4fcc-811e-79bfcc7ee501" />
 ## Description 
 
 A midi keyboard inspired by my favorite vocaloid voicebanks. : Miku, Adachi rei, and Kaai yuki. Has 3 buttons 6 touch pads, a rotary encoder and a slider.
