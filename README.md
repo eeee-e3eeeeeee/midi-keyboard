@@ -11,4 +11,4 @@ A midi keyboard inspired by my favorite vocaloid voicebanks. : Miku, Adachi rei,
 
 ### What does it do?
 
-Its supposed to hook up the keyboard to a computer and use a software (for example: garage band) to make music with it Its supposed to use the piano section because it looks like a piano!! The first button lowers the octave the second button increases octave and the 3rd button is sustain. The slider is a modulation wheel and the encoder is a filter cut off knob. 
+Its supposed to hook up the keyboard to a computer and use a software (for example: garage band) to make music with it Its supposed to use the piano section because it looks like a piano!! The first button lowers the octave the second button increases octave and the 3rd button is sustain. The slider is a modulation wheel and the encoder is a filter cut off knob. The capacitative touch keys are the actual piano keys to play music notes.
